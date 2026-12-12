@@ -1,112 +1,36 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="Zahn @Gankidea — Full-Stack & AI Systems" src="./assets/header-light.svg" width="100%">
+  <img src="./assets/header-light.svg" width="100%" alt="Zahn · Gankidea，上海">
 </picture>
 
-<br>
+你好，我是 Zahn，在东华大学读智能科学与技术。
 
-### Engineering Principles · 工程主张
+我喜欢把程序中间发生的事展示出来。学优化算法时，我想看清每一步为什么往那个方向走。让编程助手去跑远程任务时，我关心的是连接断开以后，还能不能找回刚才的作业。
 
-<table>
-  <tr>
-    <td width="33.3%" valign="top">
-      <strong>Local-First &amp; Zero-Bloat</strong><br>
-      <sub>核心数据与凭据本地可控，拒绝臃肿依赖；用纯标准库、原生 WebGL 与分层架构保持长期可维护性。</sub>
-    </td>
-    <td width="33.3%" valign="top">
-      <strong>Verifiable by Default</strong><br>
-      <sub>架构守卫、数百项自动化回归、端到端浏览器回环与加密灾备演练随代码同行，不靠口头假设交付。</sub>
-    </td>
-    <td width="33.3%" valign="top">
-      <strong>Crafted End-to-End</strong><br>
-      <sub>从底层二进制/内核事件、网络协议到 3D 交互人体、移动端手势与 AI 记忆系统，打通完整体验闭环。</sub>
-    </td>
-  </tr>
-</table>
+## 公开项目
 
----
+### [OptLab · 最优化实验室](https://github.com/Gankidea/OptLab)
 
-### Selected Work · 精选项目
+**把学习率从 0.2 改成 1，梯度下降会怎样？** 在点搜索实验里，把函数设为 `(x-2)^2`，从 0 出发。第一次会逐步靠近 2，第二次会在 0 和 4 之间往返。单步走几次，就能把公式、曲线和迭代表对起来。
 
-#### Open Source · 开源项目
+[![OptLab 黄金分割实验，观察每一步如何缩小搜索区间](https://raw.githubusercontent.com/Gankidea/OptLab/master/preview/range.png)](https://github.com/Gankidea/OptLab)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Gankidea/AgentMemoryManager">AgentMemoryManager</a> &nbsp;<code>Public</code></h4>
-      <p>面向 <strong>LangChain / LangGraph</strong> 的 AI Agent 三层记忆管理微服务，将长短期记忆从业务逻辑中解耦。</p>
-      <ul>
-        <li><strong>三层模型</strong>：会话记忆 + 用户跨会话画像 + Agent Skill / 人设</li>
-        <li><strong>双模检索</strong>：pgvector 余弦相似度 + 全文检索，支持可选 LLM 自动摘要与降级</li>
-        <li><strong>即插即用</strong>：Docker Compose 一键部署、3 行接入 Python SDK 与单页调试台</li>
-      </ul>
-      <sub><code>Python</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>pgvector</code> · <code>LangChain</code> · <code>Docker</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Gankidea/OptLab">OptLab · 最优化实验室</a> &nbsp;<code>Public</code></h4>
-      <p>面向《最优化理论与方法》的 <strong>Web 交互式教学实验平台</strong>，融合动态算法演示与前端感知 AI 助教。</p>
-      <ul>
-        <li><strong>核心实验</strong>：一维搜索、线性规划单纯形/两阶段法、SVM 与 SMO 核技巧三维可视化</li>
-        <li><strong>前端感知助教</strong>：识别页面控件与 SVG 元数据，自然语言高亮引导并自动总结实验笔记</li>
-        <li><strong>工程闭环</strong>：JWT 认证、实验持久化、CSV 导出与统一自动评测集构建框架</li>
-      </ul>
-      <sub><code>FastAPI</code> · <code>D3.js</code> · <code>Three.js</code> · <code>MathJax</code> · <code>LangChain</code> · <code>PostgreSQL</code></sub>
-    </td>
-  </tr>
-</table>
+这是三人课程设计，教学版放在我的 Fork 中。我负责表达式求值、优化算法、三维投影和数值验证。六个实验都能离线运行，解压后双击 `index.html` 即可。
 
-#### Private Systems · 自研系统
+[下载教学版](https://github.com/Gankidea/OptLab/archive/refs/heads/master.zip)　·　[求解器](https://github.com/Gankidea/OptLab/blob/master/assets/js/lib/algos.js)　·　[数值测试](https://github.com/Gankidea/OptLab/blob/master/assets/js/lib/test-suite.js)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Gankidea/gymlab">Gymlab练谱</a> &nbsp;<code>Private</code></h4>
-      <p><strong>看懂每一组</strong> — 跨端本地优先的力量训练与营养记录闭环平台。</p>
-      <ul>
-        <li><strong>3D 交互人体</strong>：647,798 面自研 WebGL1 渲染器，覆盖 13 部位 / 53 精细靶点 / 136 肌肉网格，支持精细引线与深度遮挡</li>
-        <li><strong>完整业务闭环</strong>：274 项动作库、周期日历、逐组实录、饮食扫码记食、个人实验室（配片/1RM/等量替换）与肌群账本诊断</li>
-        <li><strong>跨端架构与验证</strong>：共享纯 TS 内核 <code>@gymlab/core</code> 同时驱动微信小程序与 Expo 移动客户端，覆盖 L1–L6 云同步与 658 项自动回归</li>
-      </ul>
-      <sub><code>TypeScript</code> · <code>WeChat MiniProgram</code> · <code>Expo</code> · <code>React Native</code> · <code>WebGL</code> · <code>Local-First</code></sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Gankidea/vps-control">VPS Control · 节点与远程控制台</a> &nbsp;<code>Private</code></h4>
-      <p>零外部依赖的自托管节点管理、多端订阅分发与整站灾备平台（纯源码与文档，零凭据入库）。</p>
-      <ul>
-        <li><strong>双态安全隔离</strong>：公网监看态 / 本机回环控制态严格分离，单文件 SSH stdin 执行器与固定指纹校验</li>
-        <li><strong>订阅与自动化切流</strong>：四格式固定订阅与分流规则定时同步、多机 2×2 用量趋势、本机 DNSPod API 3.0 自动切流与回滚</li>
-        <li><strong>灾备与监控</strong>：主站认证加密整站灾备（源站失联可独立恢复）、四路外部探针与 Telegram 补货 Bark 推送</li>
-      </ul>
-      <sub><code>Python 3.10+ Stdlib</code> · <code>Xray REALITY</code> · <code>Nginx SNI</code> · <code>Debian 13</code> · <code>Disaster Recovery</code></sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4><a href="https://github.com/Gankidea/wx_crawler">wx_crawler · Linux 微信事件驱动采集器</a> &nbsp;<code>Private</code></h4>
-      <p>面向 Linux 微信 4.x 的内核事件驱动群聊消息采集链路，无轮询、白名单群过滤、存储层解耦。</p>
-      <ul>
-        <li><strong>动态取钥与页级解密</strong>：ELF 静态分析定位断点取钥，SQLCipher 4 页级 AES-256-CBC 解密与 HMAC-SHA512 校验，自动处理数据库逻辑收缩与撕裂页</li>
-        <li><strong>低延迟增量同步</strong>：<code>inotify</code> 300ms 静默去抖 + WAL 帧级增量同步，支持 zstd 解压还原与 SQLite / PostgreSQL 双形态落库</li>
-      </ul>
-      <sub><code>Python</code> · <code>Linux inotify</code> · <code>SQLCipher4</code> · <code>OpenSSL</code> · <code>SQLAlchemy</code> · <code>PostgreSQL</code></sub>
-    </td>
-  </tr>
-</table>
+### [colab-gpu · 远程 GPU 任务](https://github.com/Gankidea/colab-gpu)
 
----
+在不同编程助手之间切换时，同一套工具往往要装到不同位置。我在 [JamesDimachkie 的项目](https://github.com/JamesDimachkie/colab-gpu)上补了一个 Python 安装器，可以先预览目标目录，再选择链接或复制。
 
-### Stack &amp; Craft · 技术栈与能力矩阵
+扩展分支也整理了两种 MCP 连接方式，分别用于操作浏览器里的笔记本和管理远程运行时。我还补了作业 ID 校验和错误信息中的令牌处理。
 
-| 维度 | 核心工具与技术 |
-| --- | --- |
-| **Languages** | `Python 3.10+` · `TypeScript` · `JavaScript (ES6+)` · `SQL` · `Shell` |
-| **Backend &amp; Systems** | `FastAPI` · `SQLAlchemy` · `PostgreSQL (pgvector)` · `SQLite` · `Docker` · `Nginx` · `Linux / systemd` |
-| **Frontend &amp; Cross-Platform** | `WeChat MiniProgram` · `React Native / Expo` · `WebGL / Three.js` · `D3.js` · `Vanilla Web` |
-| **AI &amp; Quality Engineering** | `LangChain` · `LangGraph` · `Agent Memory Systems` · `Architecture Guardrails` · `Headless Chrome E2E` |
+[安装器源码](https://github.com/Gankidea/colab-gpu/blob/21822d84d1a1b818886bbe431275f452d009059b/skills/colab-gpu/scripts/install_skill.py)　·　[安装测试](https://github.com/Gankidea/colab-gpu/blob/21822d84d1a1b818886bbe431275f452d009059b/tests/test_install_skill.py)　·　[两次提交的完整差异](https://github.com/Gankidea/colab-gpu/compare/4e8e234a411396dc93d0201f92ee3156722e289d...21822d84d1a1b818886bbe431275f452d009059b)
 
----
+## 另外两个自用项目
 
-<p align="center">
-  <sub>Shanghai, China · Building thoughtful, verifiable software.</sub>
-</p>
+**练谱 Gymlab**　我用 TypeScript 让微信小程序和 Expo 客户端共用训练记录规则，再用 WebGL 把练过的部位标到人体上。这里有个很实际的取舍，改了下周的训练计划，上周真正做过的组数还得原样保留。
+
+**VPS Control**　我把多台服务器的日常监看和本机管理分开，管理私钥留在自己的电脑上。做灾备时，我更关心备份能否在另一台机器上恢复，所以把隔离恢复演练安排在正式切换之前。
+
+这两个仓库保持私有，欢迎交流跨端数据同步、三维交互和恢复演练。

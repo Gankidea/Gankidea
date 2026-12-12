@@ -1,65 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Zahn @Gankidea — Full-Stack &amp; AI Systems Builder">
-  <defs>
-    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fbfcfd"/>
-      <stop offset="60%" stop-color="#f5f8fc"/>
-      <stop offset="100%" stop-color="#eef3fa"/>
-    </linearGradient>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#2da44e" stop-opacity="0.35"/>
-    </linearGradient>
-    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#cbd5e1" opacity="0.55"/>
-    </pattern>
-    <clipPath id="card-clip">
-      <rect x="0.5" y="0.5" width="1199" height="247" rx="16"/>
-    </clipPath>
-  </defs>
-
-  <g clip-path="url(#card-clip)">
-    <rect x="0.5" y="0.5" width="1199" height="247" rx="16" fill="url(#bg-light)"/>
-    <rect x="760" y="0" width="440" height="248" fill="url(#dots-light)"/>
-
-    <!-- Subtle geometric topology artwork on the right -->
-    <g fill="none" stroke-linecap="round">
-      <circle cx="1038" cy="124" r="132" stroke="#0969da" stroke-opacity="0.08" stroke-width="1.2"/>
-      <circle cx="1038" cy="124" r="92" stroke="#0969da" stroke-opacity="0.14" stroke-width="1.2"/>
-      <circle cx="1038" cy="124" r="52" stroke="#0969da" stroke-opacity="0.24" stroke-width="1.4"/>
-      <path d="M 860 198 C 930 142, 986 152, 1038 124 C 1086 98, 1124 62, 1184 48" stroke="url(#accent-line)" stroke-width="2"/>
-      <path d="M 884 226 C 954 176, 1004 180, 1054 150 C 1104 120, 1140 94, 1192 84" stroke="#0969da" stroke-opacity="0.18" stroke-width="1.2" stroke-dasharray="4 6"/>
-      <circle cx="946" cy="153" r="4" fill="#0969da" fill-opacity="0.55"/>
-      <circle cx="1038" cy="124" r="5.5" fill="#0969da"/>
-      <circle cx="1038" cy="124" r="11" stroke="#0969da" stroke-opacity="0.28" stroke-width="1.5"/>
-      <circle cx="1126" cy="72" r="4" fill="#2da44e" fill-opacity="0.75"/>
-    </g>
-
-    <!-- Left typography block -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="56" y="54" font-size="12" font-weight="600" letter-spacing="2.2" fill="#57606a">SHANGHAI · SYSTEMS &amp; INTERACTIVE ENGINEERING</text>
-
-      <text x="54" y="114" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Zahn</text>
-      <text x="174" y="112" font-size="20" font-weight="500" fill="#656d76" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, monospace">@Gankidea</text>
-
-      <text x="56" y="152" font-size="16.5" font-weight="400" fill="#424a53">
-        Full-Stack &amp; AI Systems · Local-First Apps, 3D WebGL, Agent Memory &amp; Self-Hosted Infra
-      </text>
-
-      <!-- Minimal pills -->
-      <g transform="translate(56, 180)" font-size="12.5" font-weight="500">
-        <rect x="0" y="0" width="154" height="30" rx="15" fill="#ffffff" stroke="#d0d7de"/>
-        <circle cx="16" cy="15" r="3.5" fill="#0969da"/>
-        <text x="28" y="19.5" fill="#24292f">5 Featured Systems</text>
-
-        <rect x="166" y="0" width="176" height="30" rx="15" fill="#ffffff" stroke="#d0d7de"/>
-        <circle cx="182" cy="15" r="3.5" fill="#2da44e"/>
-        <text x="194" y="19.5" fill="#24292f">Local-First &amp; Zero-Bloat</text>
-
-        <rect x="354" y="0" width="168" height="30" rx="15" fill="#ffffff" stroke="#d0d7de"/>
-        <circle cx="370" cy="15" r="3.5" fill="#8250df"/>
-        <text x="382" y="19.5" fill="#24292f">Verifiable Architecture</text>
-      </g>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="252" viewBox="0 0 1120 252" role="img" aria-label="Zahn · Gankidea, Shanghai">
+  <rect width="1120" height="252" rx="16" fill="#f6f4ec"/>
+  <g fill="#152f37">
+    <text x="52" y="150" font-size="132" font-family="Georgia, 'Times New Roman', serif" letter-spacing="-6">Zahn</text>
+    <text x="60" y="205" font-family="Menlo, Consolas, monospace" font-size="19" letter-spacing="3">GANKIDEA  /  SHANGHAI</text>
   </g>
-  <rect x="0.5" y="0.5" width="1199" height="247" rx="16" fill="none" stroke="#d8dee4"/>
+  <g transform="translate(882 119) rotate(-24)" fill="none" stroke="#136e69" stroke-width="1.7">
+    <ellipse rx="23" ry="10" opacity="0.98"/>
+    <ellipse rx="42" ry="18.38" opacity="0.92"/>
+    <ellipse rx="63" ry="27.52" opacity="0.86"/>
+    <ellipse rx="86" ry="37.42" opacity="0.81"/>
+    <ellipse rx="111" ry="48.08" opacity="0.75"/>
+    <ellipse rx="138" ry="59.5" opacity="0.69"/>
+    <ellipse rx="167" ry="71.68" opacity="0.63"/>
+    <ellipse rx="198" ry="84.62" opacity="0.57"/>
+    <ellipse rx="231" ry="98.32" opacity="0.52"/>
+    <ellipse rx="266" ry="112.78" opacity="0.46"/>
+    <ellipse rx="303" ry="128" opacity="0.40"/>
+    <ellipse rx="342" ry="143.98000000000002" opacity="0.34"/>
+    <ellipse rx="383" ry="160.72" opacity="0.28"/>
+    <ellipse rx="426" ry="178.22" opacity="0.23"/>
+    <ellipse rx="471" ry="196.48000000000002" opacity="0.17"/>
+  </g>
+  <path d="M505 46 L691 202 715 92 801 165 818 112 857 134 882 119" fill="none" stroke="#cb4c20" stroke-width="3.5" stroke-linejoin="round"/>
+  <g fill="#cb4c20" stroke="#f6f4ec" stroke-width="2">
+    <circle cx="505" cy="46" r="6"/>
+    <circle cx="691" cy="202" r="6"/>
+    <circle cx="715" cy="92" r="6"/>
+    <circle cx="801" cy="165" r="6"/>
+    <circle cx="818" cy="112" r="6"/>
+    <circle cx="857" cy="134" r="6"/>
+    <circle cx="882" cy="119" r="9"/>
+  </g>
 </svg>
