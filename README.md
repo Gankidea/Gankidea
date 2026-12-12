@@ -10,7 +10,7 @@
 <td width="50%" valign="top">
 <sub>01　/　算法可视化</sub>
 <h3><a href="https://github.com/Gankidea/OptLab">OptLab</a></h3>
-<p>单步回放六个优化实验，对照曲线与迭代数据。</p>
+<p>六个离线实验，用曲线和迭代表呈现求解过程。</p>
 <sub>JavaScript · D3<br><a href="https://github.com/Gankidea/OptLab/blob/master/assets/js/lib/algos.js">求解器 ↗</a></sub>
 </td>
 <td width="50%" valign="top">
@@ -30,7 +30,7 @@
 <td width="50%" valign="top">
 <sub>04　/　系统运维</sub>
 <h3>VPS Control</h3>
-<p>集中监看多台主机，在隔离环境演练恢复。</p>
+<p>多机监看与隔离环境下的恢复演练。</p>
 <sub>Python · Linux<br>Private</sub>
 </td>
 </tr>
