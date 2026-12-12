@@ -7,13 +7,13 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 <sub>01　/　算法可视化</sub>
 <h3><a href="https://github.com/Gankidea/OptLab">OptLab</a></h3>
 <p>六个离线实验，用曲线和迭代表呈现求解过程。</p>
 <sub>JavaScript · D3<br><a href="https://github.com/Gankidea/OptLab/blob/master/assets/js/lib/algos.js">求解器 ↗</a></sub>
 </td>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 <sub>02　/　开发工具</sub>
 <h3><a href="https://github.com/Gankidea/colab-gpu">colab-gpu</a></h3>
 <p>为 Colab 扩展跨客户端安装与远程作业校验。</p>
@@ -21,13 +21,13 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 <sub>03　/　跨端应用</sub>
 <h3>Gymlab</h3>
 <p>在三维人体上查看每组训练涉及的肌群。</p>
 <sub>TypeScript · WebGL<br>Private</sub>
 </td>
-<td width="50%" valign="top">
+<td width="460" valign="top">
 <sub>04　/　系统运维</sub>
 <h3>VPS Control</h3>
 <p>多机监看与隔离环境下的恢复演练。</p>
