@@ -34,4 +34,12 @@
 <sub>Python · Linux<br>Private</sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<sub>05　/　Agent 记忆</sub>
+<h3><a href="https://github.com/Gankidea/whyweft">Whyweft</a></h3>
+<p>跨助手接续项目，分开查看已审核决策和待核实的交接。</p>
+<sub>Python · Git<br><a href="https://github.com/Gankidea/whyweft/blob/main/demo.py">纠错与回滚演示 ↗</a></sub>
+</td>
+</tr>
 </table>
