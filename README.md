@@ -16,8 +16,8 @@
 <td width="460" valign="top">
 <sub>02　/　开发工具</sub>
 <h3><a href="https://github.com/Gankidea/colab-gpu">colab-gpu</a></h3>
-<p>为 Colab 扩展跨客户端安装与远程作业校验。</p>
-<sub>Python · MCP<br><a href="https://github.com/Gankidea/colab-gpu/blob/21822d84d1a1b818886bbe431275f452d009059b/skills/colab-gpu/scripts/install_skill.py">安装器 ↗</a></sub>
+<p>多个助手共享一份 Skill，断线后按作业名查进度。</p>
+<sub>Python · MCP<br><a href="https://github.com/Gankidea/colab-gpu/blob/ce2a39786566fe1b24181d5cd61b97b279ffc280/skills/colab-gpu/scripts/install_skill.py">安装与回滚 ↗</a></sub>
 </td>
 </tr>
 <tr>
