@@ -38,7 +38,7 @@
 <td colspan="2" valign="top">
 <sub>05　/　Agent 记忆</sub>
 <h3><a href="https://github.com/Gankidea/whyweft">Whyweft</a></h3>
-<p>跨助手跨项目接续记忆，助手提案由你签名后才生效。</p>
+<p>换个助手也能查到决策依据。签名采纳修订，回滚保留历史。</p>
 <sub>Python · Git<br><a href="https://github.com/Gankidea/whyweft/blob/main/demo.py">纠错与回滚演示 ↗</a></sub>
 </td>
 </tr>
