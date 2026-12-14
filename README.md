@@ -24,7 +24,7 @@
 <td width="460" valign="top">
 <sub>03　/　跨端应用</sub>
 <h3>Gymlab</h3>
-<p>在三维人体上查看每组训练涉及的肌群。</p>
+<p>逐组记录力量训练，在三维人体上回看练到了哪些肌群。</p>
 <sub>TypeScript · WebGL<br>Private</sub>
 </td>
 <td width="460" valign="top">
