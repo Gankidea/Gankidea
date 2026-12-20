@@ -10,13 +10,13 @@
 <td width="460" valign="top">
 <sub>01　/　算法可视化</sub>
 <h3><a href="https://github.com/Gankidea/OptLab">OptLab</a></h3>
-<p>九个离线实验与八篇导读，用等高线、迭代表与 KKT 检验回放求解。</p>
+<p>九个离线实验与八篇导读，用等高线与 KKT 检验回放求解。</p>
 <sub>JavaScript · D3<br><a href="https://github.com/Gankidea/OptLab/blob/master/assets/js/lib/algos.js">求解器 ↗</a></sub>
 </td>
 <td width="460" valign="top">
 <sub>02　/　开发工具</sub>
 <h3><a href="https://github.com/Gankidea/colab-gpu">colab-gpu</a></h3>
-<p>多助手共享一份 Skill，断线按作业名续查，扩展多端安装与回滚。</p>
+<p>多助手共享 Skill，断线按作业名续查，扩展多端安装回滚。</p>
 <sub>Python · MCP<br><a href="https://github.com/Gankidea/colab-gpu/blob/codex/local-colab/skills/colab-gpu/scripts/install_skill.py">安装与回滚 ↗</a></sub>
 </td>
 </tr>
@@ -24,7 +24,7 @@
 <td width="460" valign="top">
 <sub>03　/　跨端应用</sub>
 <h3>Gymlab</h3>
-<p>微信小程序与 Expo 共享本地内核，逐组实录并在三维人体回看肌群分布。</p>
+<p>微信与 Expo 共享本地内核，逐组实录并三维回看肌群分布。</p>
 <sub>TypeScript · WebGL<br>Private</sub>
 </td>
 <td width="460" valign="top">
