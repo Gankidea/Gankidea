@@ -30,8 +30,8 @@
 <td width="460" valign="top">
 <sub>04　/　系统运维</sub>
 <h3><a href="https://github.com/Gankidea/Veilport">Veilport</a></h3>
-<p>双态多机运维台，本机管私钥与加密灾备演练，公网零断流监看分发。</p>
-<sub>Python · Linux<br><a href="https://github.com/Gankidea/Veilport/blob/main/outputs/vps-control/disaster_archive.py">认证加密灾备 ↗</a></sub>
+<p>双态多机控制面，443 SNI 同口复用，支持通行密钥与整站加密灾备。</p>
+<sub>零依赖 WebAuthn 通行密钥 · 443 SNI 复用与整站加密灾备<br><a href="https://github.com/Gankidea/Veilport/blob/main/outputs/vps-control/webauthn_auth.py">零依赖通行密钥 ↗</a> · <a href="https://github.com/Gankidea/Veilport/blob/main/docs/ARCHITECTURE.md">架构规范 ↗</a></sub>
 </td>
 </tr>
 <tr>
