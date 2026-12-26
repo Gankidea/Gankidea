@@ -29,9 +29,9 @@
 </td>
 <td width="460" valign="top">
 <sub>04　/　系统运维</sub>
-<h3>VPS Control</h3>
+<h3><a href="https://github.com/Gankidea/Veilport">Veilport</a></h3>
 <p>双态多机运维台，本机管私钥与加密灾备演练，公网零断流监看分发。</p>
-<sub>Python · Linux<br>Private</sub>
+<sub>Python · Linux<br><a href="https://github.com/Gankidea/Veilport/blob/main/outputs/vps-control/disaster_archive.py">认证加密灾备 ↗</a></sub>
 </td>
 </tr>
 <tr>
