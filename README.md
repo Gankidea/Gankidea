@@ -35,11 +35,17 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="460" valign="top">
 <sub>05　/　Agent 记忆</sub>
 <h3><a href="https://github.com/Gankidea/whyweft">Whyweft</a></h3>
 <p>跨助手共享签名决策库，支持两级增量检索、只读体检与离线备份验真。</p>
 <sub>Python · Git<br><a href="https://github.com/Gankidea/whyweft/blob/main/whyweft/doctor.py">只读全链路体检 ↗</a></sub>
+</td>
+<td width="460" valign="top">
+<sub>06　/　量化研究</sub>
+<h3>QuantAgent</h3>
+<p>沪深 300 日频量化研究智能体，隔离语言推理与高精度逐笔回测归因。</p>
+<sub>Python · MCP<br>Private</sub>
 </td>
 </tr>
 </table>
